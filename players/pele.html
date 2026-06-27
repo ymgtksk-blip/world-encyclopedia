@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pelé | World Encyclopedia</title>
+<meta name="description" content="Brazilian forward, only three-time World Cup winner, hailed as football&#x27;s king.">
+<link rel="canonical" href="https://ymgtksk-blip.github.io/world-encyclopedia/players/pele.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="row"><a href="../index.html"><h1>World Encyclopedia</h1></a></div></header>
+<main class="detail">
+<div class="crumb"><a href="../index.html">← World Encyclopedia</a></div>
+<div class="row" style="justify-content:flex-end"><select id="lang"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="ar">العربية</option><option value="fr">Français</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="ko">한국어</option><option value="it">Italiano</option></select></div>
+<h1 id="name">Pelé</h1>
+<div id="summary" class="summary">Brazilian forward, only three-time World Cup winner, hailed as football&#x27;s king.</div>
+<dl class="specs"><dt>Nationality</dt><dd>BR</dd><dt>Born</dt><dd>1940</dd><dt>Position</dt><dd>CF</dd><dt>Foot</dt><dd>Both</dd><dt>Club</dt><dd>retired</dd><dt>Former clubs</dt><dd>Santos FC, New York Cosmos</dd><dt>Caps</dt><dd>92</dd><dt>Intl goals</dt><dd>77</dd><dt>Major titles</dt><dd>World Cup, Domestic League</dd></dl>
+<span class="badge">✓ Verified</span><div class="src">Sources: <a href="https://en.wikipedia.org/wiki/Pel%C3%A9" target="_blank" rel="noopener">[1]</a><a href="https://www.transfermarkt.us/pele/profil/spieler/17121" target="_blank" rel="noopener">[2]</a><a href="https://simple.wikipedia.org/wiki/Pel%C3%A9" target="_blank" rel="noopener">[3]</a><a href="https://www.olympics.com/en/news/pele-goals-scored-football-career-how-many" target="_blank" rel="noopener">[4]</a></div>
+</main>
+<script>
+const D={"name": {"en": "Pelé", "zh": "贝利", "hi": "पेले", "es": "Pelé", "ar": "بيليه", "fr": "Pelé", "pt": "Pelé", "ru": "Пеле", "ja": "ペレ", "de": "Pelé", "ko": "펠레", "it": "Pelé"}, "summary": {"en": "Brazilian forward, only three-time World Cup winner, hailed as football's king.", "zh": "巴西传奇前锋，唯一三夺世界杯的球员，被誉为足球之王。", "hi": "ब्राज़ील के महान फॉरवर्ड, तीन बार विश्व कप जीतने वाले एकमात्र खिलाड़ी, फुटबॉल के बादशाह।", "es": "Delantero brasileño, único triple campeón del mundo, considerado el rey del fútbol.", "ar": "مهاجم برازيلي أسطوري، الوحيد الفائز بثلاث كؤوس عالمية، ويُلقب بملك كرة القدم.", "fr": "Attaquant brésilien, seul triple champion du monde, surnommé le roi du football.", "pt": "Atacante brasileiro, único tricampeão mundial, considerado o rei do futebol.", "ru": "Бразильский нападающий, единственный трёхкратный чемпион мира, король футбола.", "ja": "ブラジルの伝説的フォワード。唯一の3度のワールドカップ王者、サッカーの王様。", "de": "Brasilianischer Stürmer, einziger dreifacher Weltmeister, König des Fußballs.", "ko": "브라질의 전설적 공격수, 유일한 월드컵 3회 우승자, 축구의 왕.", "it": "Attaccante brasiliano, unico tre volte campione del mondo, il re del calcio."}};const FB=["en","ja"];
+function pick(o,l){if(!o)return "";if(typeof o==="string")return o;if(o[l])return o[l];for(const c of FB){if(o[c])return o[c];}const v=Object.values(o);return v.length?v[0]:"";}
+const sel=document.getElementById("lang");sel.value="en";
+sel.addEventListener("change",()=>{const l=sel.value;document.documentElement.lang=l;document.body.dir=(l==="ar")?"rtl":"ltr";
+document.getElementById("name").textContent=pick(D.name,l);document.getElementById("summary").textContent=pick(D.summary,l);});
+</script>
+<footer>World Encyclopedia · データは出典付き・検証済みのみ掲載</footer>
+</body>
+</html>
